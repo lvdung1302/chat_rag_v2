@@ -1,0 +1,13 @@
+pdfplumber
+ollama
+qdrant-client
+fastapi==0.78.0
+uvicorn==0.21.1
+pytesseract
+pdf2image
+Pillow
+openai>=1.0.0
+requests
+google-generativeai
+python-multipart
+sentence-transformers
